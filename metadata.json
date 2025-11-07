@@ -1,0 +1,5 @@
+{
+  "name": "PokeFeedback App",
+  "description": "Um aplicativo para pesquisar informações sobre Pokémon e enviar feedback. Demonstra navegação, requisições GET para a PokéAPI e requisições POST para uma API de exemplo.",
+  "requestFramePermissions": []
+}
